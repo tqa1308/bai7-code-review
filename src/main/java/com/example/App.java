@@ -1,7 +1,7 @@
 package com.example;
 
-public class App {
-    public void run() {
+public class app {
+    public void Run() {
         System.out.println("Hello World!");
     }
 }
